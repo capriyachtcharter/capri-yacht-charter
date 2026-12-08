@@ -17,6 +17,7 @@ const TOUR_SHOWCASE_ORDER = [
   "tour-capri-positano", // La Più Richiesta
   "tour-capri-sorrento",
   "tour-penisola-amalfitana",
+  "tour-costiera-amalfitana",
   "tour-capri-full-day",
   "tour-ischia-procida",
   "tour-capri-ischia",
@@ -34,6 +35,7 @@ const TOUR_SHOWCASE_ORDER_LARGE_YACHT = [
   "tour-capri-positano", // La Più Richiesta
   "tour-capri-sorrento",
   "tour-penisola-amalfitana",
+  "tour-costiera-amalfitana",
   "tour-custom", // Su Misura — bumped up: multi-day fits these boats
   "tour-capri-full-day",
   "tour-ischia-procida",

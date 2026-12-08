@@ -23,6 +23,7 @@ const TOUR_ITEMS: Record<string, { item: number; flow: number }> = {
   "capri-sorrento": { item: 776399, flow: FLOW.capriPositano },
   "capri-costiera-amalfitana": { item: 776475, flow: FLOW.amalfiCoast },
   "penisola-costiera-amalfitana": { item: 776501, flow: FLOW.amalfiCoast },
+  "costiera-amalfitana": { item: 776506, flow: FLOW.amalfiCoast },
   "capri-ischia": { item: 776479, flow: FLOW.ischia },
   "ischia-procida": { item: 776485, flow: FLOW.ischia },
   "ischia-full-day": { item: 776488, flow: FLOW.ischia },

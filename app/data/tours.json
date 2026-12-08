@@ -4,11 +4,11 @@
     "legacyId": "tour-island",
     "category": "daily",
     "hours": "4h",
-    "priceFrom": "1.200 €",
+    "priceFrom": "1.259 €",
     "pricesByBoat": {
-      "primatist-g65": "3.000 €",
-      "primatist-g50": "2.200 €",
-      "sarima-39": "1.200 €"
+      "primatist-g65": "3.148 €",
+      "primatist-g50": "2.098 €",
+      "sarima-39": "1.259 €"
     },
     "image": "/tours/capri-island.jpg",
     "imageHome": "/tours/capri-island-home.jpg",
@@ -67,11 +67,11 @@
     "legacyId": "tour-full-day",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.256 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "5.456 €",
+      "primatist-g50": "3.777 €",
+      "sarima-39": "2.256 €"
     },
     "tag": "value",
     "image": "/tours/capri-amalfi.jpg",
@@ -129,11 +129,11 @@
     "legacyId": "tour-capri-positano",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.098 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "5.141 €",
+      "primatist-g50": "3.567 €",
+      "sarima-39": "2.098 €"
     },
     "tag": "popular",
     "image": "/tours/capri-positano.jpg",
@@ -190,11 +190,11 @@
     "legacyId": "tour-capri-ischia",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.518 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "6.085 €",
+      "primatist-g50": "4.197 €",
+      "sarima-39": "2.518 €"
     },
     "image": "/tours/capri-ischia.jpg",
     "boats": [
@@ -252,11 +252,11 @@
     "legacyId": "tour-ischia-procida",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.518 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "6.085 €",
+      "primatist-g50": "4.197 €",
+      "sarima-39": "2.518 €"
     },
     "image": "/tours/ischia-procida.jpg",
     "boats": [
@@ -314,11 +314,11 @@
     "legacyId": "tour-capri-sorrento",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "1.993 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "4.984 €",
+      "primatist-g50": "3.410 €",
+      "sarima-39": "1.993 €"
     },
     "image": "/tours/capri-sorrento.jpg",
     "boats": [
@@ -376,11 +376,11 @@
     "legacyId": "tour-capri-full-day",
     "category": "daily",
     "hours": "7h",
-    "priceFrom": "1.700 €",
+    "priceFrom": "1.784 €",
     "pricesByBoat": {
-      "primatist-g65": "4.500 €",
-      "primatist-g50": "3.200 €",
-      "sarima-39": "1.700 €"
+      "primatist-g65": "4.511 €",
+      "primatist-g50": "3.043 €",
+      "sarima-39": "1.784 €"
     },
     "image": "/tours/capri-island.jpg",
     "boats": [
@@ -440,11 +440,11 @@
     "legacyId": "tour-capri-positano-half",
     "category": "daily",
     "hours": "4h",
-    "priceFrom": "1.200 €",
+    "priceFrom": "1.574 €",
     "pricesByBoat": {
-      "primatist-g65": "3.000 €",
-      "primatist-g50": "2.200 €",
-      "sarima-39": "1.200 €"
+      "primatist-g65": "3.777 €",
+      "primatist-g50": "2.623 €",
+      "sarima-39": "1.574 €"
     },
     "image": "/tours/capri-positano.jpg",
     "boats": [
@@ -498,11 +498,11 @@
     "legacyId": "tour-penisola-amalfitana",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.518 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "5.928 €",
+      "primatist-g50": "4.144 €",
+      "sarima-39": "2.518 €"
     },
     "image": "/tours/capri-amalfi.jpg",
     "boats": [
@@ -558,15 +558,75 @@
     }
   },
   {
+    "slug": "costiera-amalfitana",
+    "legacyId": "tour-costiera-amalfitana",
+    "category": "daily",
+    "hours": "8h",
+    "priceFrom": "2.098 €",
+    "pricesByBoat": {
+      "primatist-g65": "5.246 €",
+      "primatist-g50": "3.777 €",
+      "sarima-39": "2.098 €"
+    },
+    "image": "/tours/capri-amalfi.jpg",
+    "boats": [
+      "primatist-g65",
+      "primatist-g50",
+      "sarima-39"
+    ],
+    "it": {
+      "title": "Costiera Amalfitana",
+      "meta": "Giornata Intera · 8 ore",
+      "short": "La Costiera Amalfitana dal mare: Punta Campanella, Nerano, Li Galli, Positano, il Fiordo di Furore e Amalfi.",
+      "long": "Partenza alle 10:00 dal porto scelto. Navigazione oltre Punta Campanella e lungo la Costiera Amalfitana, con vista dal mare su Nerano, Li Galli, Positano, Praiano, il Fiordo di Furore, Conca dei Marini e Amalfi. Tempo libero per sbarcare a Positano e ad Amalfi (opzionale). Sosta pranzo in un ristorante sul mare (pranzo non incluso). Rientro al porto di partenza alle 18:00.",
+      "itinerary": [
+        "Partenza dal porto scelto (10:00)",
+        "Punta Campanella · Nerano · Li Galli",
+        "Positano dal mare · sbarco opzionale",
+        "Praiano · Fiordo di Furore",
+        "Conca dei Marini · Amalfi · sbarco opzionale",
+        "Pranzo in ristorante sul mare (non incluso)",
+        "Rientro previsto alle 18:00"
+      ],
+      "highlights": [
+        "Li Galli",
+        "Positano",
+        "Fiordo di Furore",
+        "Amalfi"
+      ]
+    },
+    "en": {
+      "title": "Amalfi Coast",
+      "meta": "Full Day · 8 Hours",
+      "short": "The Amalfi Coast from the sea: Punta Campanella, Nerano, Li Galli, Positano, the Furore Fjord and Amalfi.",
+      "long": "Departure at 10:00 from the port you choose. Cruise past Punta Campanella and along the Amalfi Coast, with sea views of Nerano, the Li Galli islands, Positano, Praiano, the Furore Fjord, Conca dei Marini and Amalfi. Free time to land in Positano and Amalfi (optional). Lunch stop at a seaside restaurant (lunch not included). Back at the departure port at 18:00.",
+      "itinerary": [
+        "Departure from your chosen port (10:00)",
+        "Punta Campanella · Nerano · Li Galli",
+        "Positano from the sea · optional landing",
+        "Praiano · Furore Fjord",
+        "Conca dei Marini · Amalfi · optional landing",
+        "Lunch at a seaside restaurant (not included)",
+        "Expected return at 18:00"
+      ],
+      "highlights": [
+        "Li Galli",
+        "Positano",
+        "Furore Fjord",
+        "Amalfi"
+      ]
+    }
+  },
+  {
     "slug": "ischia-full-day",
     "legacyId": "tour-ischia",
     "category": "daily",
     "hours": "8h",
-    "priceFrom": "2.000 €",
+    "priceFrom": "2.466 €",
     "pricesByBoat": {
-      "primatist-g65": "5.000 €",
-      "primatist-g50": "3.600 €",
-      "sarima-39": "2.000 €"
+      "primatist-g65": "5.875 €",
+      "primatist-g50": "4.092 €",
+      "sarima-39": "2.466 €"
     },
     "image": "/tours/ischia-procida.jpg",
     "boats": [

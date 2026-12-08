@@ -134,6 +134,7 @@ export const tourImagePosition: Record<string, string> = {
   "tour-ischia-procida": "center bottom", // Corricella: the colorful marina/waterfront (prettiest part)
   "tour-full-day": "center bottom",       // Amalfi: show the town/waterfront
   "tour-penisola-amalfitana": "center bottom", // reuse Amalfi shot
+  "tour-costiera-amalfitana": "center bottom", // reuse Amalfi shot
   "tour-capri-positano-half": "center",   // reuse Positano shot, default center
   "tour-custom": "center 78%",            // bespoke: keep the three yachts in frame
 };

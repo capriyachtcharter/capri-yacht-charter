@@ -49,7 +49,7 @@ const base = {
           meta: "Giornata Intera · 8 ore",
           title: "Capri & Costiera Amalfitana",
           desc: "Imbarco Capri o Amalfi. Positano, i borghi di Amalfi. Pranzo a bordo o in una caletta nascosta.",
-          price: "2.000 €",
+          price: "2.256 €",
         },
         {
           id: "tour-capri-positano",
@@ -57,7 +57,7 @@ const base = {
           meta: "Giornata Intera · 8 ore",
           title: "Capri & Positano",
           desc: "Imbarco a Capri. Positano dal mare con sbarco opzionale, soste bagno nelle cale più belle.",
-          price: "2.000 €",
+          price: "2.098 €",
         },
         {
           id: "tour-capri-sorrento",
@@ -65,7 +65,7 @@ const base = {
           meta: "Giornata Intera · 8 ore",
           title: "Capri & Sorrento",
           desc: "Imbarco Capri o Sorrento. Bagni della Regina Giovanna, Sorrento, giro dell'isola dopo pranzo.",
-          price: "2.000 €",
+          price: "1.993 €",
         },
         {
           id: "tour-penisola-amalfitana",
@@ -73,7 +73,7 @@ const base = {
           meta: "Giornata Intera · 8 ore",
           title: "Sorrento & Costiera Amalfitana",
           desc: "Partenza da Sorrento. Punta Campanella, Li Galli, Positano, Praiano, Fiordo di Furore, Amalfi.",
-          price: "2.000 €",
+          price: "2.518 €",
         },
       ],
     },
@@ -357,7 +357,7 @@ const base = {
           meta: "Full Day · 8 Hours",
           title: "Capri & Amalfi Coast",
           desc: "Boarding from Capri or Amalfi. Positano, Amalfi villages. Lunch on board or in a hidden cove.",
-          price: "€2,000",
+          price: "€2,256",
         },
         {
           id: "tour-capri-positano",
@@ -365,7 +365,7 @@ const base = {
           meta: "Full Day · 8 Hours",
           title: "Capri & Positano",
           desc: "Boarding from Capri. Positano from the sea with optional landing, swim stops in the best coves.",
-          price: "€2,000",
+          price: "€2,098",
         },
         {
           id: "tour-capri-sorrento",
@@ -373,7 +373,7 @@ const base = {
           meta: "Full Day · 8 Hours",
           title: "Capri & Sorrento",
           desc: "Boarding from Capri or Sorrento. Regina Giovanna baths, Sorrento, island tour after lunch.",
-          price: "€2,000",
+          price: "€1,993",
         },
         {
           id: "tour-penisola-amalfitana",
@@ -381,7 +381,7 @@ const base = {
           meta: "Full Day · 8 Hours",
           title: "Sorrento & Amalfi Coast",
           desc: "Departure from Sorrento. Punta Campanella, Li Galli, Positano, Praiano, Furore Fjord, Amalfi.",
-          price: "€2,000",
+          price: "€2,518",
         },
       ],
     },
