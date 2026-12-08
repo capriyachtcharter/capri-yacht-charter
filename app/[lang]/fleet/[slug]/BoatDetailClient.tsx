@@ -7,6 +7,7 @@ import PageShell from "../../../components/PageShell";
 import TourCarousel, { type CarouselItem } from "../../../components/TourCarousel";
 import { useLang } from "../../../i18n/LanguageProvider";
 import { boatBySlug } from "../../../data/fleet";
+import { allBookingUrl } from "../../../data/booking";
 import { tours, formatPrice } from "../../../data/tours";
 
 // Same showcase order as the /tours hub bento + Altri — tagged tours first,
@@ -106,11 +107,7 @@ export default function BoatDetailPage() {
 
           <div className="boat-hero-actions">
             <a
-              href={`https://wa.me/393335741333?text=${encodeURIComponent(
-                lang === "it"
-                  ? `Ciao, vorrei prenotare lo yacht ${c.name}.`
-                  : `Hi, I'd like to book the ${c.name} yacht.`
-              )}`}
+              href={allBookingUrl(lang)}
               target="_blank"
               rel="noopener"
               className="btn-primary"

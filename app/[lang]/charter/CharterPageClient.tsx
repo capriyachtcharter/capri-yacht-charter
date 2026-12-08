@@ -5,7 +5,7 @@ import Link from "next/link";
 import PageShell from "../../components/PageShell";
 import PhotoGrid from "../../components/PhotoGrid";
 import { cmsField, useLang } from "../../i18n/LanguageProvider";
-import { FAREHARBOR_URL } from "../../data/booking";
+import { shortRentalsBookingUrl } from "../../data/booking";
 
 // Noleggio breve — same structure as the Tour su misura page (/tailor-made):
 // hero → intro → numbered steps → photo grid → what's included + CTA → choose the boat.
@@ -255,7 +255,7 @@ export default function CharterPage() {
             <p {...f("pages.charter.ctaText", "multiline")}>
               {p.ctaText}
             </p>
-            <a href={FAREHARBOR_URL} target="_blank" rel="noopener" className="btn-primary" {...f("pages.charter.book")}>
+            <a href={shortRentalsBookingUrl(lang)} target="_blank" rel="noopener" className="btn-primary" {...f("pages.charter.book")}>
               {p.book}
             </a>
           </div>

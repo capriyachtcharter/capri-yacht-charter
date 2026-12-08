@@ -4,6 +4,7 @@ import Link from "next/link";
 import PageShell from "../../components/PageShell";
 import BoatCarousel from "../../components/BoatCarousel";
 import { cmsField, useLang } from "../../i18n/LanguageProvider";
+import { allBookingUrl } from "../../data/booking";
 
 export default function FleetHubPage() {
   const { lang, t, path, f, boatByLegacyId } = useLang();
@@ -67,7 +68,7 @@ export default function FleetHubPage() {
                         {t.fleet.discover}
                       </Link>
                       <a
-                        href="https://wa.me/393335741333"
+                        href={allBookingUrl(lang)}
                         target="_blank"
                         rel="noopener"
                         className="btn-secondary-dark"

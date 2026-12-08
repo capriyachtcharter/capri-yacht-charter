@@ -7,6 +7,7 @@ import PageShell from "../../../components/PageShell";
 import { useLang } from "../../../i18n/LanguageProvider";
 import { toursBySlug, fixedDefault, variableDefault, extrasDefault, pickupDefault, formatPrice } from "../../../data/tours";
 import { boatByLegacyId } from "../../../data/fleet";
+import { tourBookingUrl } from "../../../data/booking";
 
 export default function TourDetailPage() {
   const params = useParams<{ slug: string }>();
@@ -19,6 +20,12 @@ export default function TourDetailPage() {
 
   const c = lang === "it" ? tour.it : tour.en;
   const boats = tour.boats.map((id) => boatByLegacyId[id]).filter(Boolean);
+  // FareHarbor product of this tour; the tour su misura has none and is arranged on WhatsApp.
+  const bookUrl =
+    tourBookingUrl(tour.slug, lang) ??
+    `https://wa.me/393335741333?text=${encodeURIComponent(
+      lang === "it" ? `Ciao, vorrei prenotare: ${c.title}.` : `Hi, I'd like to book: ${c.title}.`
+    )}`;
 
   return (
     <PageShell>
@@ -174,7 +181,7 @@ export default function TourDetailPage() {
                 <strong>{formatPrice(tour.priceFrom, lang)}</strong>
               </div>
               <a
-                href="https://wa.me/393335741333"
+                href={bookUrl}
                 target="_blank"
                 rel="noopener"
                 className="btn-primary tour-detail-cta"

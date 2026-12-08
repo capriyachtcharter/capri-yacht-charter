@@ -2,10 +2,10 @@
 
 import Link from "next/link";
 import { useLang } from "../i18n/LanguageProvider";
-import { FAREHARBOR_URL } from "../data/booking";
+import { shortRentalsBookingUrl } from "../data/booking";
 
 export default function BeyondTours() {
-  const { t, path, f } = useLang();
+  const { t, path, f, lang } = useLang();
 
   return (
     <section className="beyond-tours" data-reveal>
@@ -53,7 +53,7 @@ export default function BeyondTours() {
           <Link href={path("/charter")} className="beyond-cta-btn" {...f("beyond.cardCta")}>
             {t.beyond.cardCta}
           </Link>
-          <a href={FAREHARBOR_URL} target="_blank" rel="noopener" className="beyond-cta-btn-alt" {...f("beyond.book")}>
+          <a href={shortRentalsBookingUrl(lang)} target="_blank" rel="noopener" className="beyond-cta-btn-alt" {...f("beyond.book")}>
             {t.beyond.book}
           </a>
         </div>
