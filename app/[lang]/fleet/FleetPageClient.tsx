@@ -69,8 +69,6 @@ export default function FleetHubPage() {
                       </Link>
                       <a
                         href={allBookingUrl(lang)}
-                        target="_blank"
-                        rel="noopener"
                         className="btn-secondary-dark"
                         {...f("pages.fleet.book")}
                       >

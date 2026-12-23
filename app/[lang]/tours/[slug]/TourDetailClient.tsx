@@ -21,8 +21,9 @@ export default function TourDetailPage() {
   const c = lang === "it" ? tour.it : tour.en;
   const boats = tour.boats.map((id) => boatByLegacyId[id]).filter(Boolean);
   // FareHarbor product of this tour; the tour su misura has none and is arranged on WhatsApp.
+  const fhUrl = tourBookingUrl(tour.slug, lang);
   const bookUrl =
-    tourBookingUrl(tour.slug, lang) ??
+    fhUrl ??
     `https://wa.me/393335741333?text=${encodeURIComponent(
       lang === "it" ? `Ciao, vorrei prenotare: ${c.title}.` : `Hi, I'd like to book: ${c.title}.`
     )}`;
@@ -182,8 +183,7 @@ export default function TourDetailPage() {
               </div>
               <a
                 href={bookUrl}
-                target="_blank"
-                rel="noopener"
+                {...(fhUrl ? {} : { target: "_blank", rel: "noopener" })}
                 className="btn-primary tour-detail-cta"
               >
                 {lang === "it" ? "Prenota ora" : "Book now"}

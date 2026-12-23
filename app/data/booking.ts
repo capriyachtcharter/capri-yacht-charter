@@ -1,5 +1,6 @@
 // Online booking runs on FareHarbor (company "capriyachtcharter", set up by the client in
-// Nov 2026). Every "Prenota ora" / "Book now" opens the matching FareHarbor page in a new tab;
+// Nov 2026). Every "Prenota ora" / "Book now" opens the matching FareHarbor page in FareHarbor's
+// popup (Lightframe, loaded in app/[lang]/layout.tsx), so the visitor stays on the same page;
 // the tour su misura has no FareHarbor product and stays on WhatsApp.
 import type { Lang } from "../i18n/translations";
 

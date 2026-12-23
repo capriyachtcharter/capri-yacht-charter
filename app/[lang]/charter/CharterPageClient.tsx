@@ -255,7 +255,7 @@ export default function CharterPage() {
             <p {...f("pages.charter.ctaText", "multiline")}>
               {p.ctaText}
             </p>
-            <a href={shortRentalsBookingUrl(lang)} target="_blank" rel="noopener" className="btn-primary" {...f("pages.charter.book")}>
+            <a href={shortRentalsBookingUrl(lang)} className="btn-primary" {...f("pages.charter.book")}>
               {p.book}
             </a>
           </div>

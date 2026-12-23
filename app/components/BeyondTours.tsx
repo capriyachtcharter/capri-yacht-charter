@@ -53,7 +53,7 @@ export default function BeyondTours() {
           <Link href={path("/charter")} className="beyond-cta-btn" {...f("beyond.cardCta")}>
             {t.beyond.cardCta}
           </Link>
-          <a href={shortRentalsBookingUrl(lang)} target="_blank" rel="noopener" className="beyond-cta-btn-alt" {...f("beyond.book")}>
+          <a href={shortRentalsBookingUrl(lang)} className="beyond-cta-btn-alt" {...f("beyond.book")}>
             {t.beyond.book}
           </a>
         </div>

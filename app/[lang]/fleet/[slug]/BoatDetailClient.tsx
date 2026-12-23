@@ -110,8 +110,6 @@ export default function BoatDetailPage() {
           <div className="boat-hero-actions">
             <a
               href={allBookingUrl(lang)}
-              target="_blank"
-              rel="noopener"
               className="btn-primary"
             >
               {lang === "it" ? "Prenota ora" : "Book now"}

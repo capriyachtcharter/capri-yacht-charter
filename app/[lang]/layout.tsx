@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import { LanguageProvider } from "../i18n/LanguageProvider";
 import { MostoOverlay } from "@mosto-cms/next/overlay";
 import { resolveTranslations, type Lang } from "../i18n/translations";
@@ -43,6 +44,9 @@ export default async function LocaleLayout({
     >
       {children}
       <MostoOverlay allowedOrigins={OVERLAY_ORIGINS} />
+      {/* FareHarbor Lightframe: links to fareharbor.com/embeds/book/... open as a popup on the
+          same page instead of a new tab (FareHarbor's standard install). */}
+      <Script src="https://fareharbor.com/embeds/api/v1/?autolightframe=yes" strategy="afterInteractive" />
     </LanguageProvider>
   );
 }
